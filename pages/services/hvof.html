@@ -55,7 +55,7 @@
     </div>
   </header>
 
-  <main>
+  <main class="main--service-new">
 
     <section class="page-hero page-hero--hvof">
       <div class="page-hero__bg page-hero--hvof__bd" aria-hidden="true"></div>
@@ -65,44 +65,41 @@
       </div>
     </section>
 
-    <section class="service-section overview">
+    <section class="service-section overview overview--card overview--hvof">
       <div class="container">
-        <h2 class="section-title">Общее описание</h2>
-
         <div class="overview__grid">
           <div class="overview__main">
+            <h2 class="section-title">Общее описание</h2>
             <p class="overview__text">
-              HVOF (High Velocity Oxy-Fuel) — это высокоскоростной метод газопламенного напыления, при котором порошковые материалы расплавляются в струе кислородно-топливного пламени и подаются на поверхность с очень высокой скоростью. Благодаря этому покрытие получается с высокой плотностью, минимальной пористостью и отличной адгезией.
+              HVOF (High Velocity Oxy-Fuel) — это высокоскоростной метод газопламенного напыления, при котором порошковые материалы расплавляются в струе кислородно-топливного пламени<br>
+              и подаются на поверхность с очень высокой скоростью. Благодаря этому покрытие получается с высокой плотностью, минимальной пористостью и отличной адгезией.
             </p>
-            <figure class="overview__figure">
-              <img class="overview__img" src="../../images/services/hvof-scheme.png" alt="Схема процесса HVOF: подача кислорода, пропана, воздуха и порошка, скачки уплотнения, изделие с покрытием">
-            </figure>
           </div>
 
-          <ul class="feature-panel feature-panel--bold">
+          <ul class="feature-panel feature-panel--dark">
           <li class="feature-panel__item">
-            <span class="feature-panel__icon"><img src="../../images/icons/hammer.svg" alt="" width="24" height="24"></span>
+            <span class="feature-panel__icon"><img src="../../images/icons/hammer-blue.svg" alt="" width="24" height="24"></span>
             <div>
               <h3 class="feature-panel__title">Высокая износостойкость</h3>
               <p class="feature-panel__text">Увеличивает срок службы деталей.</p>
             </div>
           </li>
           <li class="feature-panel__item">
-            <span class="feature-panel__icon"><img src="../../images/icons/droplet.svg" alt="" width="24" height="24"></span>
+            <span class="feature-panel__icon"><img src="../../images/icons/droplet-blue.svg" alt="" width="24" height="24"></span>
             <div>
               <h3 class="feature-panel__title">Коррозионная стойкость</h3>
               <p class="feature-panel__text">Защищает от агрессивных сред.</p>
             </div>
           </li>
           <li class="feature-panel__item">
-            <span class="feature-panel__icon"><img src="../../images/icons/link.svg" alt="" width="24" height="24"></span>
+            <span class="feature-panel__icon"><img src="../../images/icons/link-blue.svg" alt="" width="24" height="24"></span>
             <div>
               <h3 class="feature-panel__title">Прочное сцепление</h3>
               <p class="feature-panel__text">Надежная адгезия к основе.</p>
             </div>
           </li>
           <li class="feature-panel__item">
-            <span class="feature-panel__icon"><img src="../../images/icons/layers.svg" alt="" width="24" height="24"></span>
+            <span class="feature-panel__icon"><img src="../../images/icons/layers-blue.svg" alt="" width="24" height="24"></span>
             <div>
               <h3 class="feature-panel__title">Плотное покрытие</h3>
               <p class="feature-panel__text">Минимальная пористость.</p>
@@ -117,33 +114,43 @@
       <div class="container">
         <h2 class="section-title">Как это работает: физика процесса</h2>
 
-        <ol class="steps service-section__body">
+        <figure class="process__figure">
+          <img class="process__img" src="../../images/services/hvof-scheme.png" alt="Схема процесса HVOF: подача кислорода, пропана, воздуха и порошка, скачки уплотнения, изделие с покрытием">
+        </figure>
+
+        <ol class="steps steps--row">
           <li class="step">
             <div class="step__head">
               <h3 class="step__title">Воспламенение смеси</h3>
               <span class="step__num">Шаг 1</span>
             </div>
-            <p class="step__text">Топливо и кислород подаются в распылитель и воспламеняются в камере, создавая источник энергии.</p>
+            <p class="step__text">Топливо и кислород подаются<br>
+в распылитель и воспламеняются<br>
+в камере, создавая источник энергии.</p>
           </li>
           <li class="step">
             <div class="step__head">
               <h3 class="step__title">Сверхзвуковое ускорение</h3>
               <span class="step__num">Шаг 2</span>
             </div>
-            <p class="step__text">Порошок дозатором подается в поток сгорания и в сопле разгоняется выше скорости звука.</p>
+            <p class="step__text">Порошок дозатором подается в поток<br>
+сгорания и в сопле разгоняется выше<br>
+скорости звука.</p>
           </li>
           <li class="step">
             <div class="step__head">
               <h3 class="step__title">Формирование покрытия</h3>
               <span class="step__num">Шаг 3</span>
             </div>
-            <p class="step__text">Высокоэнергетические частицы на огромной скорости ударяются о деталь, образуя плотный слой.</p>
+            <p class="step__text">Высокоэнергетические частицы на<br>
+огромной скорости ударяются о деталь,<br>
+образуя плотный слой.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <section class="service-section">
+    <section class="service-section service-section--benefits">
       <div class="container">
         <h2 class="section-title">Преимущества технологии</h2>
 
@@ -151,28 +158,35 @@
           <li class="benefit-card benefit-card--tint">
             <span class="benefit-card__icon"><img src="../../images/icons/gauge.svg" alt="" width="24" height="24"></span>
             <h3 class="benefit-card__title">Высокая скорость нанесения</h3>
-            <p class="benefit-card__text">Позволяет эффективно обрабатывать сложные детали.</p>
+            <p class="benefit-card__text">Позволяет эффективно<br>
+обрабатывать сложные<br>
+детали.</p>
           </li>
           <li class="benefit-card benefit-card--tint">
             <span class="benefit-card__icon"><img src="../../images/icons/compress.svg" alt="" width="24" height="24"></span>
             <h3 class="benefit-card__title">Плотные покрытия</h3>
-            <p class="benefit-card__text">Минимальная пористость и высокая коррозионная стойкость.</p>
+            <p class="benefit-card__text">Минимальная пористость<br>
+и высокая коррозионная<br>
+стойкость.</p>
           </li>
           <li class="benefit-card benefit-card--tint">
             <span class="benefit-card__icon"><img src="../../images/icons/swatch.svg" alt="" width="24" height="24"></span>
             <h3 class="benefit-card__title">Широкий выбор материалов</h3>
-            <p class="benefit-card__text">Металлические, керамические и композитные порошки.</p>
+            <p class="benefit-card__text">Металлические,<br>
+керамические и композитные<br>
+порошки.</p>
           </li>
           <li class="benefit-card benefit-card--tint">
             <span class="benefit-card__icon"><img src="../../images/icons/asterisk.svg" alt="" width="24" height="24"></span>
             <h3 class="benefit-card__title">Универсальность</h3>
-            <p class="benefit-card__text">Подходит для различных отраслей и типов деталей.</p>
+            <p class="benefit-card__text">Подходит для различных<br>
+отраслей и типов деталей.</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <section class="service-section">
+    <section class="service-section service-section--areas">
       <div class="container">
         <h2 class="section-title">Области применения</h2>
 
@@ -180,27 +194,37 @@
           <li class="area-card">
             <span class="area-card__icon"><img src="../../images/icons/plane.svg" alt="" width="24" height="24"></span>
             <h3 class="area-card__title">Авиация</h3>
-            <p class="area-card__text">Лопатки турбин, вентиляторов и компрессоров авиационных двигателей</p>
+            <p class="area-card__text">Лопатки турбин, вентиляторов<br>
+и компрессоров авиационных<br>
+двигателей</p>
           </li>
           <li class="area-card">
             <span class="area-card__icon"><img src="../../images/icons/zap.svg" alt="" width="24" height="24"></span>
             <h3 class="area-card__title">Электроэнергия</h3>
-            <p class="area-card__text">Промышленные газовые турбины, гидроэлектростанции и вентиляционные системы.</p>
+            <p class="area-card__text">Промышленные газовые турбины,<br>
+гидроэлектростанции и<br>
+вентиляционные системы.</p>
           </li>
           <li class="area-card">
             <span class="area-card__icon"><img src="../../images/icons/incus.svg" alt="" width="24" height="24"></span>
             <h3 class="area-card__title">Нефтехимия</h3>
-            <p class="area-card__text">Компоненты насосов, шаровые краны, седла клапанов и шнеки конвейеров.</p>
+            <p class="area-card__text">Компоненты насосов, шаровые<br>
+краны, седла клапанов и шнеки<br>
+конвейеров.</p>
           </li>
           <li class="area-card">
             <span class="area-card__icon"><img src="../../images/icons/factory.svg" alt="" width="24" height="24"></span>
             <h3 class="area-card__title">Обработка металла</h3>
-            <p class="area-card__text">Направляющие, валки сталелитейных заводов и формовочные матрицы.</p>
+            <p class="area-card__text">Направляющие, валки<br>
+сталелитейных заводов<br>
+и формовочные матрицы.</p>
           </li>
           <li class="area-card">
             <span class="area-card__icon"><img src="../../images/icons/mechanism.svg" alt="" width="24" height="24"></span>
             <h3 class="area-card__title">Общая промышленность</h3>
-            <p class="area-card__text">Корпуса и рабочие колеса насосов, экструдеры, станины и кулачки.</p>
+            <p class="area-card__text">Корпуса и рабочие колеса<br>
+насосов, экструдеры, станины<br>
+и кулачки.</p>
           </li>
         </ul>
       </div>

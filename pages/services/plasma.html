@@ -55,7 +55,7 @@
     </div>
   </header>
 
-  <main>
+  <main class="main--service-new">
 
     <section class="page-hero page-hero--plasma">
       <div class="page-hero__bg page-hero--plasma__bd" aria-hidden="true"></div>
@@ -65,44 +65,41 @@
       </div>
     </section>
 
-    <section class="service-section overview">
+    <section class="service-section overview overview--card overview--plasma">
       <div class="container">
-        <h2 class="section-title">Общее описание</h2>
-
         <div class="overview__grid">
           <div class="overview__main">
+            <h2 class="section-title">Общее описание</h2>
             <p class="overview__text">
-              Плазменное термическое напыление использует скрытую теплоту ионизированного инертного газа для создания сверхвысоких температур. Метод позволяет плавить и наносить любые тугоплавкие порошковые материалы, гарантируя максимальную плотность и прочность сцепления покрытия с основой.
+              Плазменное термическое напыление использует скрытую теплоту ионизированного инертного газа для создания сверхвысоких температур. Метод позволяет плавить<br>
+              и наносить любые тугоплавкие порошковые материалы, гарантируя максимальную плотность и прочность сцепления покрытия с основой.
             </p>
-            <figure class="overview__figure">
-              <img class="overview__img" src="../../images/services/plasma-scheme.png" alt="Схема плазменного напыления: катод, хладагент, плазмообразующий газ, напыляемый порошок, изделие с покрытием">
-            </figure>
           </div>
 
-          <ul class="feature-panel feature-panel--bold">
+          <ul class="feature-panel feature-panel--dark">
           <li class="feature-panel__item">
-            <span class="feature-panel__icon"><img src="../../images/icons/hammer.svg" alt="" width="24" height="24"></span>
+            <span class="feature-panel__icon"><img src="../../images/icons/hammer-blue.svg" alt="" width="24" height="24"></span>
             <div>
               <h3 class="feature-panel__title">Высокая износостойкость</h3>
               <p class="feature-panel__text">Защита и восстановление деталей</p>
             </div>
           </li>
           <li class="feature-panel__item">
-            <span class="feature-panel__icon"><img src="../../images/icons/droplet.svg" alt="" width="24" height="24"></span>
+            <span class="feature-panel__icon"><img src="../../images/icons/droplet-blue.svg" alt="" width="24" height="24"></span>
             <div>
               <h3 class="feature-panel__title">Коррозионная стойкость</h3>
               <p class="feature-panel__text">Защищает от агрессивных сред.</p>
             </div>
           </li>
           <li class="feature-panel__item">
-            <span class="feature-panel__icon"><img src="../../images/icons/thermal.svg" alt="" width="24" height="24"></span>
+            <span class="feature-panel__icon"><img src="../../images/icons/thermal-blue.svg" alt="" width="24" height="24"></span>
             <div>
               <h3 class="feature-panel__title">Термический барьер</h3>
               <p class="feature-panel__text">Защита от экстремальных температур.</p>
             </div>
           </li>
           <li class="feature-panel__item">
-            <span class="feature-panel__icon"><img src="../../images/icons/lightning.svg" alt="" width="24" height="24"></span>
+            <span class="feature-panel__icon"><img src="../../images/icons/lightning-light.svg" alt="" width="24" height="24"></span>
             <div>
               <h3 class="feature-panel__title">Электромодификация</h3>
               <p class="feature-panel__text">Управление проводимостью и изоляцией.</p>
@@ -117,33 +114,43 @@
       <div class="container">
         <h2 class="section-title">Как это работает: физика процесса</h2>
 
-        <ol class="steps service-section__body">
+        <figure class="process__figure">
+          <img class="process__img" src="../../images/services/plasma-scheme.png" alt="Схема плазменного напыления: катод, хладагент, плазмообразующий газ, напыляемый порошок, изделие с покрытием">
+        </figure>
+
+        <ol class="steps steps--row">
           <li class="step">
             <div class="step__head">
               <h3 class="step__title">Ионизация газа</h3>
               <span class="step__num">Шаг 1</span>
             </div>
-            <p class="step__text">Аргон проходит между электродом и соплом, где высоковольтная дуга превращает газ в плазму.</p>
+            <p class="step__text">Аргон проходит между электродом<br>
+и соплом, где высоковольтная дуга<br>
+превращает газ в плазму.</p>
           </li>
           <li class="step">
             <div class="step__head">
               <h3 class="step__title">Оптимизация смеси</h3>
               <span class="step__num">Шаг 2</span>
             </div>
-            <p class="step__text">В аргон добавляют водород. Это повышает температуру струи без опасного разгона скорости газа.</p>
+            <p class="step__text">В аргон добавляют водород.<br>
+Это повышает температуру струи<br>
+без опасного разгона скорости газа.</p>
           </li>
           <li class="step">
             <div class="step__head">
               <h3 class="step__title">Перенос материала</h3>
               <span class="step__num">Шаг 3</span>
             </div>
-            <p class="step__text">В плазменный поток впрыскивают порошок: он мгновенно плавится и переносится на деталь.</p>
+            <p class="step__text">В плазменный поток впрыскивают<br>
+порошок: он мгновенно плавится<br>
+и переносится на деталь.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <section class="service-section">
+    <section class="service-section service-section--benefits">
       <div class="container">
         <h2 class="section-title">Преимущества технологии</h2>
 
@@ -151,28 +158,40 @@
           <li class="benefit-card benefit-card--tint">
             <span class="benefit-card__icon"><img src="../../images/icons/heating.svg" alt="" width="24" height="24"></span>
             <h3 class="benefit-card__title">Экстремальный нагрев</h3>
-            <p class="benefit-card__text">Температура струи до 16 500 °C позволяет легко работать с любыми тугоплавкими материалами.</p>
+            <p class="benefit-card__text">Температура струи до 16 500 °C<br>
+позволяет легко работать с<br>
+любыми тугоплавкими<br>
+материалами.</p>
           </li>
           <li class="benefit-card benefit-card--tint">
             <span class="benefit-card__icon"><img src="../../images/icons/spraying.svg" alt="" width="24" height="24"></span>
             <h3 class="benefit-card__title">Напыление керамики</h3>
-            <p class="benefit-card__text">Идеально подходит для нанесения диоксида циркония (ZrO₂), карбида бора (B₄C) и вольфрама.</p>
+            <p class="benefit-card__text">Идеально подходит для<br>
+нанесения диоксида циркония<br>
+(ZrO₂), карбида бора (B₄C) и<br>
+вольфрама.</p>
           </li>
           <li class="benefit-card benefit-card--tint">
             <span class="benefit-card__icon"><img src="../../images/icons/expand.svg" alt="" width="24" height="24"></span>
             <h3 class="benefit-card__title">Абсолютная гибкость</h3>
-            <p class="benefit-card__text">Совместимость с широким спектром порошков: металлы, сплавы, керамика, композиты и даже стекло.</p>
+            <p class="benefit-card__text">Совместимость с широким<br>
+спектром порошков: металлы,<br>
+сплавы, керамика, композиты и<br>
+даже стекло.</p>
           </li>
           <li class="benefit-card benefit-card--tint">
             <span class="benefit-card__icon"><img src="../../images/icons/asterisk.svg" alt="" width="24" height="24"></span>
             <h3 class="benefit-card__title">Диапазон фракций</h3>
-            <p class="benefit-card__text">Стабильная обработка частиц размером от 5 до 100 мкм для получения точных функциональных слоев.</p>
+            <p class="benefit-card__text">Стабильная обработка частиц<br>
+размером от 5 до 100 мкм для<br>
+получения точных<br>
+функциональных слоев.</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <section class="service-section">
+    <section class="service-section service-section--areas">
       <div class="container">
         <h2 class="section-title">Области применения</h2>
 
@@ -180,27 +199,37 @@
           <li class="area-card">
             <span class="area-card__icon"><img src="../../images/icons/plane.svg" alt="" width="24" height="24"></span>
             <h3 class="area-card__title">Авиация</h3>
-            <p class="area-card__text">Компоненты газовых турбин, элементы планера самолета, лопатки двигателей.</p>
+            <p class="area-card__text">Компоненты газовых турбин,<br>
+элементы планера самолета,<br>
+лопатки двигателей.</p>
           </li>
           <li class="area-card">
             <span class="area-card__icon"><img src="../../images/icons/zap.svg" alt="" width="24" height="24"></span>
             <h3 class="area-card__title">Энергетика</h3>
-            <p class="area-card__text">Корпуса газовых и паровых турбин, компоненты ГЭС, твердооксидные топливные элементы.</p>
+            <p class="area-card__text">Корпуса газовых и паровых турбин,<br>
+компоненты ГЭС, твердооксидные<br>
+топливные элементы.</p>
           </li>
           <li class="area-card">
             <span class="area-card__icon"><img src="../../images/icons/incus.svg" alt="" width="24" height="24"></span>
             <h3 class="area-card__title">Нефтехимия</h3>
-            <p class="area-card__text">Компоненты насосов, запорная арматура, клапаны, облицовка технологических резервуаров.</p>
+            <p class="area-card__text">Компоненты насосов, запорная<br>
+арматура, клапаны, облицовка<br>
+технологических резервуаров.</p>
           </li>
           <li class="area-card">
             <span class="area-card__icon"><img src="../../images/icons/book.svg" alt="" width="24" height="24"></span>
             <h3 class="area-card__title">Полиграфия</h3>
-            <p class="area-card__text">Варочные котлы, анилоксовые, оттискные и коронные рулоны, узлы бумагоделательных машин.</p>
+            <p class="area-card__text">Варочные котлы, анилоксовые,<br>
+оттискные и коронные рулоны,<br>
+узлы бумагоделательных машин.</p>
           </li>
           <li class="area-card">
             <span class="area-card__icon"><img src="../../images/icons/mechanism.svg" alt="" width="24" height="24"></span>
             <h3 class="area-card__title">Тяжелая промышленность</h3>
-            <p class="area-card__text">Моечные валки, экструзионные ролики и матрицы, натяжные ролики, пресс-формы.</p>
+            <p class="area-card__text">Моечные валки, экструзионные<br>
+ролики и матрицы, натяжные<br>
+ролики, пресс-формы.</p>
           </li>
         </ul>
       </div>

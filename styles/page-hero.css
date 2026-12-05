@@ -114,3 +114,31 @@
 .page-hero--other__bd {
   background: var(--hero-fade), url("../images/industries/other-hero.jpg") right top / auto 100% no-repeat var(--color-navy-900);
 }
+
+.page-hero--hvof {
+  min-height: 41.25rem;
+}
+
+.page-hero--hvof .page-hero__inner {
+  padding-top: 15.3125rem;
+}
+
+.page-hero--hvof .page-hero__title {
+  line-height: 1.17;
+}
+
+.page-hero--hvof .page-hero__text {
+  margin-top: 1.625rem;
+}
+
+.page-hero--plasma {
+  min-height: 42.125rem;
+}
+
+.page-hero--plasma .page-hero__inner {
+  padding-top: 15.3125rem;
+}
+
+.page-hero--plasma .page-hero__text {
+  margin-top: 1.4375rem;
+}
